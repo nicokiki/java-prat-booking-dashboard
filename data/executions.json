@@ -2,31 +2,6 @@
   "schemaVersion": 1,
   "executions": [
     {
-      "executionId": "43624186514-1",
-      "playDate": "2026-11-16",
-      "booked": null,
-      "startedAt": "2026-11-14T19:36:11.384979798+01:00",
-      "outcome": "Technical failure",
-      "summary": "Booking stopped before reservation submission. Check the workflow logs.",
-      "schemaVersion": 1,
-      "bookingFormStartedAt": null,
-      "finishedAt": "2026-11-14T19:36:12.473169544+01:00",
-      "executionDate": "2026-11-14",
-      "confirmedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": null,
-          "licencia": null
-        }
-      ],
-      "availability": [],
-      "players": null,
-      "bookingDurationSeconds": null
-    },
-    {
       "executionId": "43744285553-1",
       "playDate": "2026-11-17",
       "booked": "TEE 1 ROSA 09:10",
