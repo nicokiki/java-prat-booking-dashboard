@@ -2,29 +2,11 @@
   "schemaVersion": 1,
   "executions": [
     {
-      "players": 2,
-      "finishedAt": "2026-11-15T20:00:14.021183321+01:00",
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": null,
-          "licencia": null
-        },
-        {
-          "role": "socio",
-          "name": "PISANDELLI, JUAN CRUZ",
-          "licencia": "CB05084626"
-        }
-      ],
-      "bookingFormStartedAt": null,
-      "blockedAt": "2026-11-15T20:00:05.079382303+01:00",
-      "requested": "TEE 1 ROSA 9:10",
-      "outcome": "Confirmed",
-      "bookingDurationSeconds": 11.363,
+      "startedAt": "2026-11-15T19:36:11.795382345+01:00",
       "executionId": "43744285553-1",
-      "playDate": "2026-11-17",
-      "summary": "Reservation success message observed.",
-      "booked": "TEE 1 ROSA 09:10",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": "2026-11-15T20:00:12.36313468+01:00",
       "availability": [
         {
           "executionId": "43744285553-1",
@@ -278,24 +260,35 @@
           ]
         }
       ],
-      "confirmedAt": "2026-11-15T20:00:12.36313468+01:00",
-      "startedAt": "2026-11-15T19:36:11.795382345+01:00",
+      "participants": [
+        {
+          "role": "booking-holder",
+          "name": null,
+          "licencia": null
+        },
+        {
+          "role": "socio",
+          "name": "PISANDELLI, JUAN CRUZ",
+          "licencia": "CB05084626"
+        }
+      ],
+      "summary": "Reservation success message observed.",
+      "players": 2,
+      "requested": "TEE 1 ROSA 9:10",
+      "finishedAt": "2026-11-15T20:00:14.021183321+01:00",
+      "blockedAt": "2026-11-15T20:00:05.079382303+01:00",
+      "playDate": "2026-11-17",
+      "bookingDurationSeconds": 11.363,
       "executionDate": "2026-11-15",
-      "schemaVersion": 1
+      "outcome": "Confirmed",
+      "booked": "TEE 1 ROSA 09:10"
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-17T20:00:09.882707543+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-17T19:36:33.388873991+01:00",
       "executionId": "44143212369-1",
-      "playDate": "2026-11-19",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "44143212369-1",
@@ -645,24 +638,24 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-17T19:36:33.388873991+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-17T20:00:09.882707543+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-19",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-17",
-      "schemaVersion": 1
+      "outcome": "Informational",
+      "booked": null
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-18T20:00:13.651982673+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-18T19:36:31.200705014+01:00",
       "executionId": "44364973294-1",
-      "playDate": "2026-11-20",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "44364973294-1",
@@ -1072,24 +1065,24 @@
           "options": []
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-18T19:36:31.200705014+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-18T20:00:13.651982673+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-20",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-18",
-      "schemaVersion": 1
+      "outcome": "Informational",
+      "booked": null
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-22T15:36:25.049976996+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-22T15:34:53.385895992+01:00",
       "executionId": "45033309718-1",
-      "playDate": "2026-11-23",
-      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "45033309718-1",
@@ -1368,10 +1361,17 @@
           "options": []
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-22T15:34:53.385895992+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-22T15:36:25.049976996+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-23",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-22",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/45033309718-1/screenshots/rosa-initial.png",
@@ -1467,29 +1467,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-22T20:00:13.604410465+01:00",
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": "GONZALEZ AVALIS, NICOLAS",
-          "licencia": "CB05817593"
-        },
-        {
-          "role": "socio",
-          "name": "PISANDELLI, JUAN CRUZ",
-          "licencia": "CB05084626"
-        }
-      ],
-      "bookingFormStartedAt": "2026-11-22T20:00:01.000040744+01:00",
-      "blockedAt": "2026-11-22T20:00:06.620998706+01:00",
-      "requested": "TEE 1 ROSA 8:40",
-      "outcome": "Confirmed",
-      "bookingDurationSeconds": 11.017,
+      "startedAt": "2026-11-22T19:37:58.128149532+01:00",
       "executionId": "45052615192-1",
-      "playDate": "2026-11-24",
-      "summary": "Reservation success message observed.",
-      "booked": "TEE 1 ROSA 08:40",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": "2026-11-22T20:00:01.000040744+01:00",
+      "confirmedAt": "2026-11-22T20:00:12.017121995+01:00",
       "availability": [
         {
           "executionId": "45052615192-1",
@@ -1788,10 +1770,28 @@
           ]
         }
       ],
-      "confirmedAt": "2026-11-22T20:00:12.017121995+01:00",
-      "startedAt": "2026-11-22T19:37:58.128149532+01:00",
+      "participants": [
+        {
+          "role": "booking-holder",
+          "name": "GONZALEZ AVALIS, NICOLAS",
+          "licencia": "CB05817593"
+        },
+        {
+          "role": "socio",
+          "name": "PISANDELLI, JUAN CRUZ",
+          "licencia": "CB05084626"
+        }
+      ],
+      "summary": "Reservation success message observed.",
+      "players": 2,
+      "requested": "TEE 1 ROSA 8:40",
+      "finishedAt": "2026-11-22T20:00:13.604410465+01:00",
+      "blockedAt": "2026-11-22T20:00:06.620998706+01:00",
+      "playDate": "2026-11-24",
+      "bookingDurationSeconds": 11.017,
       "executionDate": "2026-11-22",
-      "schemaVersion": 1,
+      "outcome": "Confirmed",
+      "booked": "TEE 1 ROSA 08:40",
       "screenshots": [
         {
           "path": "data/executions/45052615192-1/screenshots/rosa-initial.png",
@@ -1809,18 +1809,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-23T20:00:40.737354014+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-23T19:38:01.617032999+01:00",
       "executionId": "45233774303-1",
-      "playDate": "2026-11-25",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "45233774303-1",
@@ -2090,10 +2083,17 @@
           "options": []
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-23T19:38:01.617032999+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-23T20:00:40.737354014+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-25",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-23",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/45233774303-1/screenshots/rosa-initial.png",
@@ -2150,18 +2150,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-24T20:00:12.197156814+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-24T19:38:00.826974169+01:00",
       "executionId": "45454819617-1",
-      "playDate": "2026-11-26",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "45454819617-1",
@@ -2756,10 +2749,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-24T19:38:00.826974169+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-24T20:00:12.197156814+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-26",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-24",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/45454819617-1/screenshots/rosa-initial.png",
@@ -2790,18 +2790,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-25T20:00:12.241605279+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-25T19:38:04.719543544+01:00",
       "executionId": "45670716642-1",
-      "playDate": "2026-11-27",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "45670716642-1",
@@ -3301,10 +3294,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-25T19:38:04.719543544+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-25T20:00:12.241605279+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-27",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-25",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/45670716642-1/screenshots/rosa-initial.png",
@@ -3335,18 +3335,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-26T20:01:03.930140223+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-26T19:38:10.004295248+01:00",
       "executionId": "45872466604-1",
-      "playDate": "2026-11-28",
-      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "45872466604-1",
@@ -3585,10 +3578,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-26T19:38:10.004295248+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-26T20:01:03.930140223+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-28",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-26",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/45872466604-1/screenshots/rosa-initial.png",
@@ -3658,18 +3658,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-27T20:01:08.453543945+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-27T19:38:29.761950775+01:00",
       "executionId": "46046207039-1",
-      "playDate": "2026-11-29",
-      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "46046207039-1",
@@ -3868,10 +3861,17 @@
           "options": []
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-27T19:38:29.761950775+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-27T20:01:08.453543945+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-29",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-27",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/46046207039-1/screenshots/rosa-initial.png",
@@ -3941,18 +3941,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-28T20:00:11.675692489+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-28T19:38:09.029670885+01:00",
       "executionId": "46173508422-1",
-      "playDate": "2026-11-30",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "46173508422-1",
@@ -4547,10 +4540,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-28T19:38:09.029670885+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-28T20:00:11.675692489+01:00",
+      "blockedAt": null,
+      "playDate": "2026-11-30",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-28",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/46173508422-1/screenshots/rosa-initial.png",
@@ -4581,18 +4581,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-29T20:00:09.201001908+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-29T19:38:04.243371012+01:00",
       "executionId": "46292769864-1",
-      "playDate": "2026-12-01",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "46292769864-1",
@@ -5167,10 +5160,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-29T19:38:04.243371012+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-29T20:00:09.201001908+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-01",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-29",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/46292769864-1/screenshots/rosa-initial.png",
@@ -5201,18 +5201,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-11-30T20:00:10.055821591+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-11-30T19:38:08.344892304+01:00",
       "executionId": "46479605946-1",
-      "playDate": "2026-12-02",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "46479605946-1",
@@ -5592,10 +5585,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-11-30T19:38:08.344892304+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-11-30T20:00:10.055821591+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-02",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-11-30",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/46479605946-1/screenshots/rosa-initial.png",
@@ -5626,18 +5626,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-01T20:00:11.425026863+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-01T19:38:08.368370437+01:00",
       "executionId": "46709773949-1",
-      "playDate": "2026-12-03",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "46709773949-1",
@@ -6232,10 +6225,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-01T19:38:08.368370437+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-01T20:00:11.425026863+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-03",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-01",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/46709773949-1/screenshots/rosa-initial.png",
@@ -6266,18 +6266,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-02T20:00:10.752304378+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-02T19:38:05.559651791+01:00",
       "executionId": "46935340564-1",
-      "playDate": "2026-12-04",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "46935340564-1",
@@ -6817,10 +6810,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-02T19:38:05.559651791+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-02T20:00:10.752304378+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-04",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-02",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/46935340564-1/screenshots/rosa-initial.png",
@@ -6851,39 +6851,11 @@
       ]
     },
     {
-      "players": 4,
-      "finishedAt": "2026-12-03T20:00:25.696468321+01:00",
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": "GONZALEZ AVALIS, NICOLAS",
-          "licencia": "CB05817593"
-        },
-        {
-          "role": "socio",
-          "name": "PISANDELLI, JUAN CRUZ",
-          "licencia": "CB05084626"
-        },
-        {
-          "role": "socio",
-          "name": "CLAVELL PRAT, SERGIO",
-          "licencia": "CB05995087"
-        },
-        {
-          "role": "socio",
-          "name": "ALEGRE ORDUNA, ALEIX",
-          "licencia": "CB05649898"
-        }
-      ],
-      "bookingFormStartedAt": "2026-12-03T20:00:01.000442503+01:00",
-      "blockedAt": "2026-12-03T20:00:07.940108882+01:00",
-      "requested": "TEE 1 ROSA 8:40",
-      "outcome": "Confirmed",
-      "bookingDurationSeconds": 17.893,
+      "startedAt": "2026-12-03T19:38:11.198353298+01:00",
       "executionId": "47168925678-1",
-      "playDate": "2026-12-05",
-      "summary": "Reservation success message observed.",
-      "booked": "TEE 1 ROSA 08:40",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": "2026-12-03T20:00:01.000442503+01:00",
+      "confirmedAt": "2026-12-03T20:00:18.893727821+01:00",
       "availability": [
         {
           "executionId": "47168925678-1",
@@ -7368,10 +7340,38 @@
           ]
         }
       ],
-      "confirmedAt": "2026-12-03T20:00:18.893727821+01:00",
-      "startedAt": "2026-12-03T19:38:11.198353298+01:00",
+      "participants": [
+        {
+          "role": "booking-holder",
+          "name": "GONZALEZ AVALIS, NICOLAS",
+          "licencia": "CB05817593"
+        },
+        {
+          "role": "socio",
+          "name": "PISANDELLI, JUAN CRUZ",
+          "licencia": "CB05084626"
+        },
+        {
+          "role": "socio",
+          "name": "CLAVELL PRAT, SERGIO",
+          "licencia": "CB05995087"
+        },
+        {
+          "role": "socio",
+          "name": "ALEGRE ORDUNA, ALEIX",
+          "licencia": "CB05649898"
+        }
+      ],
+      "summary": "Reservation success message observed.",
+      "players": 4,
+      "requested": "TEE 1 ROSA 8:40",
+      "finishedAt": "2026-12-03T20:00:25.696468321+01:00",
+      "blockedAt": "2026-12-03T20:00:07.940108882+01:00",
+      "playDate": "2026-12-05",
+      "bookingDurationSeconds": 17.893,
       "executionDate": "2026-12-03",
-      "schemaVersion": 1,
+      "outcome": "Confirmed",
+      "booked": "TEE 1 ROSA 08:40",
       "screenshots": [
         {
           "path": "data/executions/47168925678-1/screenshots/rosa-initial.png",
@@ -7402,39 +7402,11 @@
       ]
     },
     {
-      "players": 4,
-      "finishedAt": "2026-12-04T20:00:24.085078907+01:00",
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": "GONZALEZ AVALIS, NICOLAS",
-          "licencia": "CB05817593"
-        },
-        {
-          "role": "socio",
-          "name": "PISANDELLI, JUAN CRUZ",
-          "licencia": "CB05084626"
-        },
-        {
-          "role": "socio",
-          "name": "CLAVELL PRAT, SERGIO",
-          "licencia": "CB05995087"
-        },
-        {
-          "role": "socio",
-          "name": "BENEDITO GALMES, AGUSTI",
-          "licencia": "CBB1932496"
-        }
-      ],
-      "bookingFormStartedAt": "2026-12-04T20:00:01.000235357+01:00",
-      "blockedAt": "2026-12-04T20:00:07.668438779+01:00",
-      "requested": "TEE 1 AMARILLO 8:45",
-      "outcome": "Confirmed",
-      "bookingDurationSeconds": 14.953,
+      "startedAt": "2026-12-04T19:38:01.92202441+01:00",
       "executionId": "47393141175-1",
-      "playDate": "2026-12-06",
-      "summary": "Reservation success message observed.",
-      "booked": "TEE 1 AMARILLO 08:45",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": "2026-12-04T20:00:01.000235357+01:00",
+      "confirmedAt": "2026-12-04T20:00:15.953422835+01:00",
       "availability": [
         {
           "executionId": "47393141175-1",
@@ -7733,10 +7705,38 @@
           "options": []
         }
       ],
-      "confirmedAt": "2026-12-04T20:00:15.953422835+01:00",
-      "startedAt": "2026-12-04T19:38:01.92202441+01:00",
+      "participants": [
+        {
+          "role": "booking-holder",
+          "name": "GONZALEZ AVALIS, NICOLAS",
+          "licencia": "CB05817593"
+        },
+        {
+          "role": "socio",
+          "name": "PISANDELLI, JUAN CRUZ",
+          "licencia": "CB05084626"
+        },
+        {
+          "role": "socio",
+          "name": "CLAVELL PRAT, SERGIO",
+          "licencia": "CB05995087"
+        },
+        {
+          "role": "socio",
+          "name": "BENEDITO GALMES, AGUSTI",
+          "licencia": "CBB1932496"
+        }
+      ],
+      "summary": "Reservation success message observed.",
+      "players": 4,
+      "requested": "TEE 1 AMARILLO 8:45",
+      "finishedAt": "2026-12-04T20:00:24.085078907+01:00",
+      "blockedAt": "2026-12-04T20:00:07.668438779+01:00",
+      "playDate": "2026-12-06",
+      "bookingDurationSeconds": 14.953,
       "executionDate": "2026-12-04",
-      "schemaVersion": 1,
+      "outcome": "Confirmed",
+      "booked": "TEE 1 AMARILLO 08:45",
       "screenshots": [
         {
           "path": "data/executions/47393141175-1/screenshots/amarillo-initial.png",
@@ -7767,29 +7767,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-05T20:00:20.224523752+01:00",
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": "GONZALEZ AVALIS, NICOLAS",
-          "licencia": "CB05817593"
-        },
-        {
-          "role": "socio",
-          "name": "PISANDELLI, JUAN CRUZ",
-          "licencia": "CB05084626"
-        }
-      ],
-      "bookingFormStartedAt": "2026-12-05T20:00:00.999853894+01:00",
-      "blockedAt": "2026-12-05T20:00:07.98372201+01:00",
-      "requested": "TEE 1 ROSA 8:40",
-      "outcome": "Confirmed",
-      "bookingDurationSeconds": 12.036,
+      "startedAt": "2026-12-05T19:38:05.842228063+01:00",
       "executionId": "47551141385-1",
-      "playDate": "2026-12-07",
-      "summary": "Reservation success message observed.",
-      "booked": "TEE 1 ROSA 08:40",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": "2026-12-05T20:00:00.999853894+01:00",
+      "confirmedAt": "2026-12-05T20:00:13.036013398+01:00",
       "availability": [
         {
           "executionId": "47551141385-1",
@@ -8369,10 +8351,28 @@
           ]
         }
       ],
-      "confirmedAt": "2026-12-05T20:00:13.036013398+01:00",
-      "startedAt": "2026-12-05T19:38:05.842228063+01:00",
+      "participants": [
+        {
+          "role": "booking-holder",
+          "name": "GONZALEZ AVALIS, NICOLAS",
+          "licencia": "CB05817593"
+        },
+        {
+          "role": "socio",
+          "name": "PISANDELLI, JUAN CRUZ",
+          "licencia": "CB05084626"
+        }
+      ],
+      "summary": "Reservation success message observed.",
+      "players": 2,
+      "requested": "TEE 1 ROSA 8:40",
+      "finishedAt": "2026-12-05T20:00:20.224523752+01:00",
+      "blockedAt": "2026-12-05T20:00:07.98372201+01:00",
+      "playDate": "2026-12-07",
+      "bookingDurationSeconds": 12.036,
       "executionDate": "2026-12-05",
-      "schemaVersion": 1,
+      "outcome": "Confirmed",
+      "booked": "TEE 1 ROSA 08:40",
       "screenshots": [
         {
           "path": "data/executions/47551141385-1/screenshots/rosa-initial.png",
@@ -8403,29 +8403,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-06T20:00:18.933745117+01:00",
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": "GONZALEZ AVALIS, NICOLAS",
-          "licencia": "CB05817593"
-        },
-        {
-          "role": "socio",
-          "name": "PISANDELLI, JUAN CRUZ",
-          "licencia": "CB05084626"
-        }
-      ],
-      "bookingFormStartedAt": "2026-12-06T20:00:01.000127705+01:00",
-      "blockedAt": "2026-12-06T20:00:10.791037858+01:00",
-      "requested": "TEE 1 ROSA 8:40",
-      "outcome": "Confirmed",
-      "bookingDurationSeconds": 15.16,
+      "startedAt": "2026-12-06T19:38:02.129571496+01:00",
       "executionId": "47682560442-1",
-      "playDate": "2026-12-08",
-      "summary": "Reservation success message observed.",
-      "booked": "TEE 1 AMARILLO 08:35",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": "2026-12-06T20:00:01.000127705+01:00",
+      "confirmedAt": "2026-12-06T20:00:16.16105176+01:00",
       "availability": [
         {
           "executionId": "47682560442-1",
@@ -8734,10 +8716,28 @@
           ]
         }
       ],
-      "confirmedAt": "2026-12-06T20:00:16.16105176+01:00",
-      "startedAt": "2026-12-06T19:38:02.129571496+01:00",
+      "participants": [
+        {
+          "role": "booking-holder",
+          "name": "GONZALEZ AVALIS, NICOLAS",
+          "licencia": "CB05817593"
+        },
+        {
+          "role": "socio",
+          "name": "PISANDELLI, JUAN CRUZ",
+          "licencia": "CB05084626"
+        }
+      ],
+      "summary": "Reservation success message observed.",
+      "players": 2,
+      "requested": "TEE 1 ROSA 8:40",
+      "finishedAt": "2026-12-06T20:00:18.933745117+01:00",
+      "blockedAt": "2026-12-06T20:00:10.791037858+01:00",
+      "playDate": "2026-12-08",
+      "bookingDurationSeconds": 15.16,
       "executionDate": "2026-12-06",
-      "schemaVersion": 1,
+      "outcome": "Confirmed",
+      "booked": "TEE 1 AMARILLO 08:35",
       "screenshots": [
         {
           "path": "data/executions/47682560442-1/screenshots/rosa-initial.png",
@@ -8768,18 +8768,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-07T20:00:12.078524067+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-07T19:38:06.188968099+01:00",
       "executionId": "47885570406-1",
-      "playDate": "2026-12-09",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "47885570406-1",
@@ -9344,10 +9337,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-07T19:38:06.188968099+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-07T20:00:12.078524067+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-09",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-07",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/47885570406-1/screenshots/rosa-initial.png",
@@ -9378,18 +9378,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-08T20:00:11.440573609+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-08T19:38:07.526560442+01:00",
       "executionId": "48125092946-1",
-      "playDate": "2026-12-10",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "48125092946-1",
@@ -9949,10 +9942,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-08T19:38:07.526560442+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-08T20:00:11.440573609+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-10",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-08",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/48125092946-1/screenshots/rosa-initial.png",
@@ -9983,18 +9983,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-09T20:00:09.082816578+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-09T19:38:10.698200931+01:00",
       "executionId": "48368635399-1",
-      "playDate": "2026-12-11",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "48368635399-1",
@@ -10524,10 +10517,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-09T19:38:10.698200931+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-09T20:00:09.082816578+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-11",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-09",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/48368635399-1/screenshots/rosa-initial.png",
@@ -10558,29 +10558,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-10T20:00:19.641715517+01:00",
-      "participants": [
-        {
-          "role": "booking-holder",
-          "name": null,
-          "licencia": null
-        },
-        {
-          "role": "socio",
-          "name": "PISANDELLI, JUAN CRUZ",
-          "licencia": "CB05084626"
-        }
-      ],
-      "bookingFormStartedAt": "2026-12-10T20:00:01.000374685+01:00",
-      "blockedAt": "2026-12-10T20:00:05.64616756+01:00",
-      "requested": "TEE 1 AMARILLO 8:45",
-      "outcome": "Confirmed",
-      "bookingDurationSeconds": 10.751,
+      "startedAt": "2026-12-10T19:38:07.742423282+01:00",
       "executionId": "48611068127-1",
-      "playDate": "2026-12-12",
-      "summary": "Reservation success message observed.",
-      "booked": "TEE 1 AMARILLO 08:45",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": "2026-12-10T20:00:01.000374685+01:00",
+      "confirmedAt": "2026-12-10T20:00:11.751390349+01:00",
       "availability": [
         {
           "executionId": "48611068127-1",
@@ -10799,10 +10781,28 @@
           ]
         }
       ],
-      "confirmedAt": "2026-12-10T20:00:11.751390349+01:00",
-      "startedAt": "2026-12-10T19:38:07.742423282+01:00",
+      "participants": [
+        {
+          "role": "booking-holder",
+          "name": null,
+          "licencia": null
+        },
+        {
+          "role": "socio",
+          "name": "PISANDELLI, JUAN CRUZ",
+          "licencia": "CB05084626"
+        }
+      ],
+      "summary": "Reservation success message observed.",
+      "players": 2,
+      "requested": "TEE 1 AMARILLO 8:45",
+      "finishedAt": "2026-12-10T20:00:19.641715517+01:00",
+      "blockedAt": "2026-12-10T20:00:05.64616756+01:00",
+      "playDate": "2026-12-12",
+      "bookingDurationSeconds": 10.751,
       "executionDate": "2026-12-10",
-      "schemaVersion": 1,
+      "outcome": "Confirmed",
+      "booked": "TEE 1 AMARILLO 08:45",
       "screenshots": [
         {
           "path": "data/executions/48611068127-1/screenshots/amarillo-initial.png",
@@ -10820,18 +10820,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-11T20:01:00.796214596+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-11T19:38:02.961951552+01:00",
       "executionId": "48842571848-1",
-      "playDate": "2026-12-13",
-      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "48842571848-1",
@@ -11025,10 +11018,17 @@
           "options": []
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-11T19:38:02.961951552+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-11T20:01:00.796214596+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-13",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-11",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/48842571848-1/screenshots/rosa-initial.png",
@@ -11124,18 +11124,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-12T20:01:25.29927461+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-12T19:38:05.707556449+01:00",
       "executionId": "49007258702-1",
-      "playDate": "2026-12-14",
-      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "49007258702-1",
@@ -11178,10 +11171,17 @@
           "options": []
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-12T19:38:05.707556449+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-12T20:01:25.29927461+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-14",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-12",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/49007258702-1/screenshots/rosa-initial.png",
@@ -11290,18 +11290,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-13T20:00:10.314343114+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-13T19:38:02.280989207+01:00",
       "executionId": "49144046126-1",
-      "playDate": "2026-12-15",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "49144046126-1",
@@ -11816,10 +11809,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-13T19:38:02.280989207+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-13T20:00:10.314343114+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-15",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-13",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/49144046126-1/screenshots/rosa-initial.png",
@@ -11850,18 +11850,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-14T20:00:09.555650619+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-14T19:38:06.438028616+01:00",
       "executionId": "49354842932-1",
-      "playDate": "2026-12-16",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "49354842932-1",
@@ -12421,10 +12414,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-14T19:38:06.438028616+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-14T20:00:09.555650619+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-16",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-14",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/49354842932-1/screenshots/rosa-initial.png",
@@ -12455,18 +12455,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-15T20:00:10.505046211+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-15T19:38:13.946485703+01:00",
       "executionId": "49609483716-1",
-      "playDate": "2026-12-17",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "49609483716-1",
@@ -12886,10 +12879,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-15T19:38:13.946485703+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-15T20:00:10.505046211+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-17",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-15",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/49609483716-1/screenshots/rosa-initial.png",
@@ -12920,18 +12920,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-16T20:00:09.383378336+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-16T19:38:10.440097074+01:00",
       "executionId": "49866244016-1",
-      "playDate": "2026-12-18",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "49866244016-1",
@@ -13366,10 +13359,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-16T19:38:10.440097074+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-16T20:00:09.383378336+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-18",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-16",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/49866244016-1/screenshots/rosa-initial.png",
@@ -13400,18 +13400,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-17T20:01:01.059844909+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-17T19:38:00.742587695+01:00",
       "executionId": "50120624913-1",
-      "playDate": "2026-12-19",
-      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "50120624913-1",
@@ -13545,10 +13538,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-17T19:38:00.742587695+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-17T20:01:01.059844909+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-19",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-17",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/50120624913-1/screenshots/rosa-initial.png",
@@ -13618,18 +13618,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-18T20:00:53.963197377+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-18T19:38:03.827001685+01:00",
       "executionId": "50355594235-1",
-      "playDate": "2026-12-20",
-      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "50355594235-1",
@@ -13763,10 +13756,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-18T19:38:03.827001685+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players; nine holes checked only where 18-hole times were unavailable. No reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-18T20:00:53.963197377+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-20",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-18",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/50355594235-1/screenshots/rosa-initial.png",
@@ -13836,18 +13836,11 @@
       ]
     },
     {
-      "players": 2,
-      "finishedAt": "2026-12-19T20:00:11.312943618+01:00",
-      "participants": [],
-      "bookingFormStartedAt": null,
-      "blockedAt": null,
-      "requested": null,
-      "outcome": "Informational",
-      "bookingDurationSeconds": null,
+      "startedAt": "2026-12-19T19:38:03.922973048+01:00",
       "executionId": "50520694707-1",
-      "playDate": "2026-12-21",
-      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
-      "booked": null,
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
       "availability": [
         {
           "executionId": "50520694707-1",
@@ -14387,10 +14380,17 @@
           ]
         }
       ],
-      "confirmedAt": null,
-      "startedAt": "2026-12-19T19:38:03.922973048+01:00",
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-19T20:00:11.312943618+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-21",
+      "bookingDurationSeconds": null,
       "executionDate": "2026-12-19",
-      "schemaVersion": 1,
+      "outcome": "Informational",
+      "booked": null,
       "screenshots": [
         {
           "path": "data/executions/50520694707-1/screenshots/rosa-initial.png",
@@ -14417,6 +14417,591 @@
           "rendering": "redacted-real-form-v1",
           "width": 1140,
           "height": 1488
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-12-20T19:38:07.540632947+01:00",
+      "executionId": "50660193963-1",
+      "schemaVersion": 1,
+      "bookingFormStartedAt": null,
+      "confirmedAt": null,
+      "availability": [
+        {
+          "executionId": "50660193963-1",
+          "playDate": "2026-12-22",
+          "course": "TEE 1 ROSA",
+          "capturedAt": "2026-12-20T20:00:06.08728895+01:00",
+          "players": 2,
+          "holes": 18,
+          "selectedTime": null,
+          "options": [
+            {
+              "time": "08:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "08:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:00",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:10",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:00",
+              "places": 2,
+              "enabled": true
+            },
+            {
+              "time": "11:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:00",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:10",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:00",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:10",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:00",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:10",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:00",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:10",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:00",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:10",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:30",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:40",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:50",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "17:00",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "17:10",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "17:20",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "17:30",
+              "places": 4,
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "executionId": "50660193963-1",
+          "playDate": "2026-12-22",
+          "course": "TEE 1 AMARILLO",
+          "capturedAt": "2026-12-20T20:00:11.202111448+01:00",
+          "players": 2,
+          "holes": 18,
+          "selectedTime": null,
+          "options": [
+            {
+              "time": "08:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "08:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "08:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "09:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "10:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "11:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "12:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "13:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "14:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "15:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:25",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:35",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:45",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "16:55",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "17:05",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "17:15",
+              "places": 4,
+              "enabled": true
+            },
+            {
+              "time": "17:25",
+              "places": 4,
+              "enabled": true
+            }
+          ]
+        }
+      ],
+      "participants": [],
+      "summary": "No booking row for the target date. Availability inspected for two players and 18 holes; no reservation attempted.",
+      "players": 2,
+      "requested": null,
+      "finishedAt": "2026-12-20T20:00:11.203495572+01:00",
+      "blockedAt": null,
+      "playDate": "2026-12-22",
+      "bookingDurationSeconds": null,
+      "executionDate": "2026-12-20",
+      "outcome": "Informational",
+      "booked": null,
+      "screenshots": [
+        {
+          "path": "data/executions/50660193963-1/screenshots/rosa-initial.png",
+          "course": "TEE 1 ROSA",
+          "stage": "initial",
+          "playDate": "2026-12-22",
+          "capturedAt": "2026-12-20T20:00:03.058089913+01:00",
+          "players": 2,
+          "optionCount": 50,
+          "holes": 18,
+          "rendering": "redacted-real-form-v1",
+          "width": 1140,
+          "height": 1508
+        },
+        {
+          "path": "data/executions/50660193963-1/screenshots/amarillo-initial.png",
+          "course": "TEE 1 AMARILLO",
+          "stage": "initial",
+          "playDate": "2026-12-22",
+          "capturedAt": "2026-12-20T20:00:08.149972785+01:00",
+          "players": 2,
+          "optionCount": 55,
+          "holes": 18,
+          "rendering": "redacted-real-form-v1",
+          "width": 1140,
+          "height": 1608
         }
       ]
     }
